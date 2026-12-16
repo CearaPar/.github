@@ -1,22 +1,27 @@
-<!--
-  Modelo de pull request. Três perguntas, não um checklist.
+## Resumo
+<!-- Breve descrição do problema resolvido ou da funcionalidade entregue. Uma PR é correção ou funcionalidade, não as duas. -->
+Closes #<numero-da-issue>
 
-  Checklist de processo produz marcação automática — quem abre o PR clica em tudo sem ler, e o
-  formulário deixa de informar qualquer coisa. O que a revisão precisa saber é o que mudou, por
-  que mudou e como foi verificado; o resto o próprio diff conta melhor.
--->
+## O que foi feito
+- 
+- 
 
-## O que muda
+## Como testar
+1. 
+2. 
+- [ ] Testes automatizados adicionados/atualizados (correção: teste que falha sem ela)
 
-<!-- Uma frase. O diff mostra as linhas; aqui vai o efeito. -->
+## Evidências (UI / Logs)
+<!-- Se aplicável: antes/depois, prints ou saída relevante -->
 
-## Por quê
+## Riscos e rollback
+- Impacto / breaking change:
+- Migração de banco (como reverter, o que se perde):
+- Plano de rollback:
 
-<!-- O problema que isto resolve, e o link para a tarefa correspondente. -->
+## Checklist
+- [ ] PR focado e pequeno
+- [ ] Lint, build e CI passando
+- [ ] Documentação atualizada (se necessário)
 
-## Como verificar
-
-<!--
-  O comando que a pessoa revisora roda, ou o caminho de tela que ela percorre. Se não houver
-  jeito de verificar sem subir o ambiente inteiro, diga isso — é informação, não desculpa.
--->
+<!-- Regras completas: CONVENTIONS.md em CearaPar/foundation -->
